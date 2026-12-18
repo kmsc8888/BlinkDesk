@@ -1,2 +1,2 @@
-﻿6b0938753e4b11ceb8946ac484778170533d23f887a86599acbc87458fd087cc  packages/BlinkDesk-1.0.0-win-x64.zip
-1bfd88c8e4d486ea7f7d96c5d8644e3ea59c18b70debe1ae371cec3c975a911d  packages/BlinkDesk-Broker-1.0.0-win-x64.zip
+﻿135e05cdb1a6fb0ec3e28c4940980012242c589e806c25f78ce1e082cbb11974  packages/BlinkDesk-1.0.1-win-x64.zip
+e55132c095a96893a7281bbc96f064bc9d43c4e00da05d18705c6f533a1bedcf  packages/BlinkDesk-Broker-1.0.1-win-x64.zip
